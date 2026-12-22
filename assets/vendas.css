@@ -1,0 +1,21 @@
+/* Páginas de venda dos materiais (/materiais/{slug}/). Complementa adv.css. */
+.painel-lista{list-style:none;margin:0;padding:6px 18px}
+.painel-lista li{padding:11px 0;border-bottom:1px solid var(--linha-esc);font-size:15px;color:var(--texto-esc)}
+.painel-lista li:last-child{border-bottom:0}
+.painel-lista b{font-family:var(--f-dado);color:var(--lima);margin-right:6px}
+ol.aprende{padding-left:22px;margin:0}
+ol.aprende li{margin-bottom:.6em}
+.cartao ul{margin:4px 0 0;padding-left:18px;color:var(--tinta-2);font-size:15.5px}
+.nao-e{background:var(--papel-2);border:1px solid var(--linha);border-radius:var(--r);padding:24px 26px;margin:8px 0 24px}
+.nao-e ul{margin:0;padding-left:18px}
+.nao-e li{margin-bottom:.5em}
+.vaga-vsl{aspect-ratio:9/16;max-width:300px;margin:0 auto 32px;border:1.5px dashed var(--linha);border-radius:var(--r-g);display:grid;place-items:center;text-align:center;padding:20px;font:500 12px/1.4 var(--f-dado);color:var(--tinta-2);background:var(--branco)}
+.preco-box{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;background:var(--branco);border:1.5px solid var(--tinta);border-radius:var(--r-g);padding:28px;margin-top:32px}
+.preco-box .valor{font:700 2.4rem/1 var(--f-titulo);margin:4px 0 14px}
+.preco-box .valor small{display:block;font:400 13px/1.4 var(--f-texto);color:var(--tinta-2);margin-top:8px}
+.preco-box .inclui{margin:0;padding-left:18px;font-size:15px;color:var(--tinta-2)}
+.preco-acao{display:grid;gap:8px;justify-items:center;text-align:center}
+.preco-acao span{font:500 12px/1.3 var(--f-dado);color:var(--tinta-2)}
+.upgrade{margin:14px 0 0;font-size:14.5px}
+@media (max-width:760px){.preco-box{grid-template-columns:1fr}.preco-acao{justify-items:start;text-align:left}}
+.aviso-final{margin:32px 0 0;font-size:13.5px;color:var(--tinta-2);border-top:1px solid var(--linha);padding-top:16px}
