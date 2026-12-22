@@ -419,3 +419,19 @@ a.chip:hover{border-color:var(--lima);color:var(--lima)}
 .video-vaga{aspect-ratio:9/16;max-height:340px;margin:16px auto;display:grid;place-items:center;border:1px dashed #5A5F64;border-radius:var(--r);font-size:40px;color:var(--lima)}
 
 .base-legal span{font:500 12px/1 var(--f-dado);padding:7px 9px;border-radius:5px;border:1px solid var(--linha);color:var(--tinta);background:var(--papel)}
+
+/* 22/12/2026 · revisão de conversão */
+img.foto{width:92px;height:92px;border-radius:50%;object-fit:cover;display:block;background:var(--papel-2)}
+.envio-alt{display:none;margin-top:4px;background:var(--papel);border:1px dashed var(--tinta-2);border-radius:var(--r);padding:16px}
+.envio-alt.ativo{display:grid;gap:10px}
+.envio-alt textarea{min-height:150px;font:400 14px/1.5 var(--f-dado)}
+.envio-alt .linha-botoes{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.para-quem{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 28px}
+.para-quem > div{background:var(--branco);border:1px solid var(--linha);border-radius:var(--r);padding:18px 20px}
+.para-quem h3{font-size:1.05rem;margin:0 0 6px}
+.para-quem p{margin:0;font-size:15px;color:var(--tinta-2)}
+@media (max-width:700px){.para-quem{grid-template-columns:1fr}}
+/* Botão lima legível dentro de fundo escuro e no menu (antes o texto ficava da cor do botão) */
+a.btn.btn-lima,.escuro a.btn-lima,.menu a.btn-lima,.cta-final a.btn-lima,.faixa-cta a.btn-lima{color:var(--grafite);opacity:1}
+.escuro a.btn-tinta,a.btn.btn-tinta{color:var(--papel)}
+.menu a.btn-lima:hover{color:var(--grafite)}
