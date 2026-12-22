@@ -435,3 +435,7 @@ img.foto{width:92px;height:92px;border-radius:50%;object-fit:cover;display:block
 a.btn.btn-lima,.escuro a.btn-lima,.menu a.btn-lima,.cta-final a.btn-lima,.faixa-cta a.btn-lima{color:var(--grafite);opacity:1}
 .escuro a.btn-tinta,a.btn.btn-tinta{color:var(--papel)}
 .menu a.btn-lima:hover{color:var(--grafite)}
+/* WhatsApp ao lado do botão da reunião */
+.botoes-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cta-final a.btn-contorno,.faixa-cta a.btn-contorno,.menu a.btn-contorno,.cta-cel a.btn-contorno{color:var(--lima);border-color:var(--lima);opacity:1}
+.menu a.btn-contorno{margin-right:-8px}
