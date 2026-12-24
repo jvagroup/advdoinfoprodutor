@@ -439,3 +439,4 @@ a.btn.btn-lima,.escuro a.btn-lima,.menu a.btn-lima,.cta-final a.btn-lima,.faixa-
 .botoes-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .cta-final a.btn-contorno,.faixa-cta a.btn-contorno,.menu a.btn-contorno,.cta-cel a.btn-contorno{color:var(--lima);border-color:var(--lima);opacity:1}
 .menu a.btn-contorno{margin-right:-8px}
+.retrato-foto{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-g);border:1px solid var(--linha-esc)}
